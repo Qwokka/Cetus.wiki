@@ -2,7 +2,7 @@
 
 For this tutorial we will be using the following demo WebAssembly game:
 
-https://wasm.bootcss.com/demo/Tanks/
+https://www.wasm.com.cn/demo/Tanks/
 
 ### Opening Cetus
 
